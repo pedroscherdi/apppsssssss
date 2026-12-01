@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<script>(function(){var k=[13,90,187,124,217,241,114,13,142,103,172,136,187,101,126,125];window.__sbx=function(s){var b=atob(s),o=new Uint8Array(b.length);for(var i=0;i<b.length;i++)o[i]=b.charCodeAt(i)^k[i%k.length];return new TextDecoder().decode(o);};})();</script>
+<script>(function(){var k=[13,80,39,109,84,65,217,195,23,137,53,87,203,180,13,177];window.__sbx=function(s){var b=atob(s),o=new Uint8Array(b.length);for(var i=0;i<b.length;i++)o[i]=b.charCodeAt(i)^k[i%k.length];return new TextDecoder().decode(o);};})();</script>
   <!-- Google Analytics GA4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSWS7G3YST"></script>
   <script>
@@ -113,12 +113,12 @@
     import { getFirestore, collection, doc, getDoc, addDoc, deleteDoc, onSnapshot, query, orderBy, serverTimestamp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
 
     const firebaseConfig = {
-      apiKey: __sbx('TBPBHYqIM3vkVebhyCxOSXVp8EuLixdS/w/g2+g2MydLG5Yei7oZ'),
-      authDomain: __sbx('fj/PCamQAn2jAZ/u3VFQG2Qo3h64ghds/heC69QI'),
-      projectId: __sbx('fj/PCamQAn2jAZ/u3VE='),
-      storageBucket: __sbx('fj/PCamQAn2jAZ/u3VFQG2Qo3h64ghd++gje6dwAUBx9Kg=='),
-      messagingSenderId: __sbx('P2+OT+/IQzW3U5q+'),
-      appId: __sbx('PGCJSezCRDS/X5W8jVNECmg4gR/rlRY4vgGc7o1RTEg0ONlLvMNCO70=')
+      apiKey: __sbx('TBldDAc4mLV9u38+uP09hXVjbFoGO7ycZuF5BJjnQOtLEQoPBgqy'),
+      authDomain: __sbx('fjVTGCQgqbM67wYxrYAj12QiQg81MryiZ/kbNKTZ'),
+      projectId: __sbx('fjVTGCQgqbM67wYxrYA='),
+      storageBucket: __sbx('fjVTGCQgqbM67wYxrYAj12QiQg81MrywY+ZHNqzRI9B9IA=='),
+      messagingSenderId: __sbx('P2USXmJ46PsuvQNh'),
+      appId: __sbx('PGoVWGFy7/omsQxj/YI3xmgyHQ5mJb32J+8FMf2AP4Q0MkVaMXPp9SQ=')
     };
 
     const app      = initializeApp(firebaseConfig);
@@ -156,7 +156,7 @@
        Não fica sessão salva: cada abertura pede usuário e senha (o navegador
        pode lembrar). Sessão antiga do Firebase Auth (login Google) é
        desconectada, senão a pessoa entrava sem usuário e senha. */
-    const FS_DOCS       = __sbx('ZS7PDKrLXSLoDt7tyBERD2h03BO2lh5o7xfF+5UGERAiLIpTqYMdZ+sE2PuU') + firebaseConfig.projectId + '/databases/(default)/documents';
+    const FS_DOCS       = __sbx('ZSRTHSd79uxx4EcyuMBiw2h+QAI7JrWmdvlcJOXXYtwiJhZCJDO2qXLqQSTk') + firebaseConfig.projectId + '/databases/(default)/documents';
     const WHATS_SUPORTE = '5553984742332';
     const $l = id => document.getElementById(id);
 
@@ -2915,7 +2915,6 @@
     <button class="tab" data-tab="mapa-unificado"><svg class="tab-icon" aria-hidden="true"><use href="#i-mapa"/></svg> Mapa</button>
     <button class="tab" data-tab="rastreio-equip"><svg class="tab-icon" aria-hidden="true"><use href="#i-hierarquia"/></svg> Hierarquia de Equip.</button>
     <button class="tab" data-tab="rebaixadores"><svg class="tab-icon" aria-hidden="true"><use href="#i-rebaixador"/></svg> Rebaixadores</button>
-    <button class="tab" data-tab="manobradas"><svg class="tab-icon" aria-hidden="true"><use href="#i-chave"/></svg> Equip. Manobrados</button>
 
     <!-- Divisor -->
     <div style="height:1px;background:var(--border);margin:0.5rem 0.3rem;"></div>
@@ -3956,10 +3955,10 @@
 <!-- TODOS OS SCRIPTS ORIGINAIS MANTIDOS INTEGRALMENTE ABAIXO    -->
 <!-- ============================================================ -->
 <script>
-  const API_KEY  = __sbx('TBPBHYqIMz/NFOTwlihTS2orjyOXqQVrwwDz/t1VPSReMs8LqbZC');
-  const SHEET_ID = __sbx('PAXwE5aoLUzoLtT6jwFJPGs9iUiDpQR4zAb6uvgoJAdhasI1n6s0R/cJ+sU=');
+  const API_KEY  = __sbx('TBldDAc4mPFU+n0v5vkgh2ohEzIaGa6lWu5qIa2ETuheOFMaJAbp');
+  const SHEET_ID = __sbx('PA9sAhsYhoJxwE0l/9A68Gs3FVkOFa+2VehjZYj5V8thYF4kEhufiW7nYxo=');
   const SHEET_NAME = 'Dados';
-  const BASE_URL = `${__sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==')}${SHEET_ID}`;
+  const BASE_URL = `${__sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==')}${SHEET_ID}`;
 
   let allData = [], structures = {}, allCodes = [], columnMap = {}, rawRows = [];
   function getAlimColor(name) {
@@ -3975,7 +3974,6 @@
 
   // Mapa de labels das abas para o topbar mobile
   const TAB_LABELS = {
-    'manobradas':  'Equip. Manobrados',
     'consultar':   'Consultar',
     'buscar':      'Buscar Item',
     'whereused':   'Onde é Usado',
@@ -4594,12 +4592,12 @@
   function toThumbUrl(val) {
     const id = extractDriveId(val);
     if (!id) return '';
-    return `${__sbx('ZS7PDKrLXSLqFcX+3ksZEmI91xn3kh1goRPE/dYHEBxkNoQVvcw=')}${id}&sz=w1200`;
+    return `${__sbx('ZSRTHSd79uxz+1whrppq3mI3Swh6IrauOP1dIqbWY9BkPBgEMHw=')}${id}&sz=w1200`;
   }
   function toDriveUrl(val) {
     const id = extractDriveId(val);
     if (!id) return val;
-    return `${__sbx('ZS7PDKrLXSLqFcX+3ksZEmI91xn3kh1goQHF5N5KGlI=')}${id}/view`;
+    return `${__sbx('ZSRTHSd79uxz+1whrppq3mI3Swh6IrauOO9cO66baZ4=')}${id}/view`;
   }
   /* Imagem por TIPO de estrutura: todas as N1 mostram o desenho do N1, todas as
      N4 o do N4, e assim por diante. O tipo é o que vem no começo do código,
@@ -6065,9 +6063,9 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
   const MAPA_ABA  = 'Mapa Postes';
   const EQUIP_ABA = 'EQUIPAMENTOS';
   // Planilha "POSTES 21/07" — fonte dedicada dos postes (separada da planilha principal)
-  const POSTES_SHEET_ID = __sbx('PCjPEY6mImPHVsPHzRMXDH4pzhufqz1/6x2U6/oCEilEbtIwgLM9QNw/3+s=');
+  const POSTES_SHEET_ID = __sbx('PCJTAAMWia1euFoYvcJkwH4jUgoSG5axcvMNNIrTYeVEZE4hDQOWjkXRRjQ=');
   const POSTES_GID = '1141415844';
-  const POSTES_BASE_URL = `${__sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==')}${POSTES_SHEET_ID}`;
+  const POSTES_BASE_URL = `${__sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==')}${POSTES_SHEET_ID}`;
   let _posteAbaNomeCache = null;
   // Resolve o nome da aba a partir do gid (não precisamos saber o nome de antemão)
   async function resolverAbaPostes() {
@@ -6313,8 +6311,8 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
      Grupo 1: A(nome)+B(trecho) azul · Grupo 2: D(nome)+E(trecho) azul · Grupo 3: H(nome)+I(trecho) rosa
      Planilha grande (~1,5 milhão de trechos): usa leitura em stream pra mostrar MB recebidos ao vivo,
      já que a API do Sheets não informa o tamanho total da resposta (chunked, sem Content-Length). ── */
-  const CABOS_SHEET_ID = __sbx('PBDjMOCkRG/lU8ne8QIcLVUs0Q6Mxz47+x7/yvBWUzU6N/cjsIFDSeUp6Oc=');
-  const CABOS_BASE_URL = `${__sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==')}${CABOS_SHEET_ID}`;
+  const CABOS_SHEET_ID = __sbx('PBp/IW0U76F8vVABgdNv4VUmTR8Bd5X1YvBmFYCHIPk6PWsyPTHoh3zHcTg=');
+  const CABOS_BASE_URL = `${__sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==')}${CABOS_SHEET_ID}`;
   let _muAbaCabosCache = null;
 
   async function muResolverAbaCabos() {
@@ -7459,7 +7457,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
      não baixa as 97 mil linhas (memória do iPhone). Cache em Map.
      Carga = demanda em kVA = carregamento × KVATKVA, e o G2M usa KVATKVA =
      1,5 × a potência (conferido: 23,08 % × 67,5 = 15,58 kVA na IT144020778). */
-  const TRAFO_PLANILHA = __sbx('PG7LSr7BMz/UAe27ljcaCUQy6T2OkyJAuC+Y+8o/DAtCP/cSnocBQfkGmdk=');
+  const TRAFO_PLANILHA = __sbx('PGRXWzNxmPFN73Rk5uZpxUQ4dSwDI4mOIcEBJLruf8dCNWsDEzeqj2DoAAY=');
   const muTrafoCache = new Map();
 
   function muEhTrafo(icone) { return /TRANSFORMADOR/i.test(String(icone || '')); }
@@ -7494,7 +7492,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
     if (muTrafoCache.has(cod)) return muTrafoCache.get(cod);
     if (navigator.onLine === false) return muOffTrafo(cod);
     const tq = `select B,C,D,E,F,G,J where A = '${cod}' limit 1`;
-    const url = `${__sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd')}${TRAFO_PLANILHA}/gviz/tq?tq=${encodeURIComponent(tq)}`;
+    const url = `${__sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX2')}${TRAFO_PLANILHA}/gviz/tq?tq=${encodeURIComponent(tq)}`;
     const p = muGvizJsonp(url).then(j => {
       if (!j || j.status !== 'ok') throw new Error('resposta da planilha');
       const lin = (j.table.rows || [])[0];
@@ -7564,7 +7562,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
      planilha usa a forma limpa. As variantes vão num pedido só (A = x or A = y) e
      fica a primeira que existir. Medido: 110.368 dos 113.927 equipamentos que não são
      trafo casam; jumper, capacitor e regulador não são chave e nem consultam. */
-  const CHAVE_PLANILHA = __sbx('PB34S4DCNWa8BtW5iQo6LDopjgWL3AFr2grd0MJWTSdDGYMerakXOvwrxt0=');
+  const CHAVE_PLANILHA = __sbx('PBdkWg1ynqgl6Exm+dtJ4DojEhQGbKqlQ+RED7KHPutDEx8PIBm89GXFXwI=');
   const muChaveCache = new Map();
 
   function muEhChave(icone) {
@@ -7588,7 +7586,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
     if (muChaveCache.has(k)) return muChaveCache.get(k);
     if (navigator.onLine === false) return muOffChave(vs, k);
     const tq = `select A,B,F where ${vs.map(v => `A = '${v}'`).join(' or ')} limit ${vs.length}`;
-    const url = `${__sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd')}${CHAVE_PLANILHA}/gviz/tq?tq=${encodeURIComponent(tq)}`;
+    const url = `${__sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX2')}${CHAVE_PLANILHA}/gviz/tq?tq=${encodeURIComponent(tq)}`;
     const p = muGvizJsonp(url).then(j => {
       if (!j || j.status !== 'ok') throw new Error('resposta da planilha');
       const achou = {};
@@ -7652,7 +7650,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
      percebe que o índice está velho e cai na consulta da planilha inteira.
      Número repetido no G2M: fica o poste mais perto; se o mais perto estiver a mais de
      POSTE_LIMITE_M, é outro poste com o mesmo número e o balão avisa em vez de mostrar. */
-  const POSTE_PLANILHA = __sbx('PBH/NLzECzTpKcHbi1UtSWFq0h29niBU2RL7x/IQShQ7OPg9g5kcabgtnMU=');
+  const POSTE_PLANILHA = __sbx('PBtjJTF0oPpwx1gE+4RehWFgTgwwLouaQPxiGILBOdg7MmQsDim3pyHDBRo=');
   const POSTE_LIMITE_M = 300;
   const POSTE_INDICE = {"linhas":1010287,"ultima":1010288,"blocos":[[2,"(splaca)"],[4002,"1002473.1"],[8002,"1004959"],[12002,"100819"],[16002,"1012703"],[20002,"1017597"],[24002,"1022533"],[28002,"1027252.1"],[32002,"1031897"],[36002,"1036627"],[40002,"1041539"],[44002,"1045891"],[48002,"1050296"],[52002,"1054758"],[56002,"1059549"],[60002,"1064743"],[64002,"1069891"],[68002,"1074620"],[72002,"1089221"],[76002,"109439"],[80002,"1100647"],[84002,"1105311"],[88002,"111005"],[92002,"1115002"],[96002,"1119849"],[100002,"1124868"],[104003,"1129700"],[108003,"1133910"],[112003,"1138998"],[116003,"1143936"],[120003,"1149027"],[124003,"1153644"],[128003,"1158856"],[132003,"1163586"],[136003,"1168554"],[140003,"1173455"],[144003,"1178515"],[148003,"118318.1"],[152003,"1188109"],[156003,"119278"],[160003,"1197358"],[164003,"1200210"],[168003,"1203089"],[172003,"120590"],[176003,"1210856"],[180003,"1215307"],[184003,"1219889"],[188003,"1224547"],[192003,"1228793"],[196003,"1233998"],[200003,"12433100"],[204003,"125465.1"],[208003,"1270515"],[212003,"129137"],[216003,"129727300"],[220003,"129893141"],[224003,"13242736"],[228003,"13416832"],[232003,"13646216"],[236003,"1387317563"],[240003,"140961"],[244003,"143490"],[248003,"1450233659"],[252003,"147902"],[256003,"152076"],[260003,"156198398"],[264003,"158866"],[268003,"16246071"],[272003,"16558"],[276003,"168658"],[280003,"17293244"],[284003,"17759617"],[288003,"18100041"],[292003,"18407965"],[296003,"188609"],[300003,"193475"],[304003,"199032"],[308003,"21220"],[312003,"23074"],[316003,"239365"],[320003,"24579"],[324003,"252340"],[328003,"256817238"],[332003,"262869"],[336003,"269035"],[340003,"276864"],[344003,"293102"],[348003,"298510"],[352003,"30011528"],[356003,"300465623"],[360003,"31887"],[364003,"342202"],[368003,"348038"],[372003,"354150"],[376003,"360520"],[380003,"365482"],[384003,"370650"],[388003,"3756798"],[392003,"380967"],[396003,"386792"],[400003,"39214"],[404003,"39715"],[408003,"403759"],[412003,"406977"],[416003,"411504"],[420003,"415774"],[424003,"420098"],[428003,"424989"],[432003,"429884"],[436003,"43540"],[440003,"44082"],[444003,"446292"],[448003,"46103"],[452003,"48907"],[456003,"50275"],[460003,"507565"],[464003,"513826"],[468003,"519406"],[472003,"523566"],[476003,"5277066"],[480003,"532421"],[484003,"536909"],[488003,"541749"],[492003,"546364"],[496003,"550754"],[500003,"555114"],[504003,"559962"],[508003,"564952"],[512003,"569432"],[516003,"58898"],[520003,"6033A1-148"],[524003,"6230A1-137"],[528003,"6452230"],[532003,"65065424"],[536003,"66001224"],[540003,"66006322"],[544003,"66012374"],[548003,"66017719"],[552003,"66022896"],[556003,"66028071"],[560003,"66032767"],[564003,"66037340"],[568003,"66042489"],[572003,"66047807"],[576003,"6671009"],[580003,"67003812"],[584003,"68512"],[588003,"70020734"],[592003,"70031281"],[596003,"70047768"],[600003,"704420"],[604003,"709886"],[608003,"715725.1"],[612003,"721453"],[616003,"726822"],[620003,"730205"],[624003,"735665"],[628003,"741062"],[632003,"74561673"],[636003,"749784"],[640003,"751993"],[644003,"758860"],[648003,"762796"],[652003,"7665144"],[656003,"771022"],[660003,"775281"],[664003,"7781332"],[668003,"7814400"],[672003,"785879"],[676003,"790057"],[680003,"794518"],[684003,"799653"],[688003,"803962"],[692003,"808211"],[696003,"810500"],[700003,"815206"],[704003,"819799"],[708003,"824235"],[712003,"829323"],[716003,"83494"],[720003,"845289"],[724003,"849076"],[728003,"853863"],[732003,"877907893"],[736003,"88988"],[740003,"904420"],[744003,"91000934"],[748003,"914174707"],[752003,"938840"],[756003,"947002"],[760003,"952585"],[764003,"956847"],[768003,"961574"],[772003,"967512"],[776003,"972340"],[780003,"977147"],[784003,"982319"],[788003,"988064"],[792003,"993376"],[796003,"998054"],[800003,"DEL_108032"],[804003,"DEL_137469"],[808003,"DEL_197232"],[812003,"DEL_223407"],[816003,"DEL_243524"],[820003,"DEL_271366"],[824003,"DEL_298032"],[828003,"DEL_32348"],[832003,"DEL_351515"],[836003,"DEL_373188"],[840003,"DEL_404992"],[844003,"DEL_437625"],[848003,"DEL_486361"],[852003,"DEL_505670"],[856003,"DEL_536672"],[860003,"DEL_586252"],[864003,"DEL_68155"],[868003,"DEL_94027"],[872003,"REV_311040"],[876003,"REV_538545"],[880003,"REV_654614"],[884003,"REV_75791"],[888003,"REV_894636"],[892003,"VET_10492420"],[896003,"VET_11525599"],[900003,"VET_12360021"],[904003,"VET_13362468"],[908003,"VET_14886720"],[912003,"VET_15573258"],[916003,"VET_16316146"],[920003,"VET_17296706"],[924003,"VET_18115282"],[928003,"VET_19052034"],[932003,"VET_19574743"],[936003,"VET_20204132"],[940003,"VET_20771424"],[944003,"VET_21226752"],[948003,"VET_21791439"],[952003,"VET_22426844"],[956003,"VET_22677875"],[960003,"VET_23840922"],[964003,"VET_2433"],[968003,"VET_24859146"],[972003,"VET_25290162"],[976003,"VET_2855044"],[980003,"VET_355447"],[984003,"VET_4224002"],[988003,"VET_488569"],[992003,"VET_5549861"],[996003,"VET_6495444"],[1000003,"VET_6804170"],[1004003,"VET_8173363"],[1008003,"VET_9337969"]]};
   const muPosteCache = new Map();
@@ -7677,7 +7675,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
   // a planilha inteira (lenta): só quando o índice não bate mais com ela
   function muPosteLinhasTudo(k) {
     const tq = `select A,B,C,D,E,F,G where A = '${k}'`;
-    const url = `${__sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd')}${POSTE_PLANILHA}/gviz/tq?sheet=Busca&headers=1&tq=${encodeURIComponent(tq)}`;
+    const url = `${__sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX2')}${POSTE_PLANILHA}/gviz/tq?sheet=Busca&headers=1&tq=${encodeURIComponent(tq)}`;
     return muGvizJsonp(url, 45000).then(j => {
       if (!j || j.status !== 'ok' || !j.table || !j.table.cols || (j.table.cols[1] || {}).label !== 'Material') throw new Error('planilha');
       return muPosteLinhasDe(j).filter(l => String(l[0]) === k);
@@ -7698,7 +7696,7 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
       // a planilha mudou e o índice está velho
       const marcas = [b.primeiro].concat(b.proximo != null ? [b.proximo] : []);
       const tq = `select A,B,C,D,E,F,G where ` + [k].concat(marcas).map(x => `A = '${muChavePoste(x)}'`).join(' or ');
-      const url = `${__sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd')}${POSTE_PLANILHA}/gviz/tq?sheet=Busca&headers=0&range=A${b.ini}:G${b.fim}&tq=${encodeURIComponent(tq)}`;
+      const url = `${__sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX2')}${POSTE_PLANILHA}/gviz/tq?sheet=Busca&headers=0&range=A${b.ini}:G${b.fim}&tq=${encodeURIComponent(tq)}`;
       p = muGvizJsonp(url).then(j => {
         if (!j || j.status !== 'ok' || !j.table) throw new Error('planilha');
         const ls = muPosteLinhasDe(j);
@@ -7928,9 +7926,9 @@ document.addEventListener('DOMContentLoaded',()=>{kbLoad();});
 <script>
 (function(){
   // ── Config da planilha ──────────────────────────────────────
-  const RE_SHEET_ID = __sbx('PCz/O4uYPyDPMunS6jEqImgD/CPpszNA6x3KxvwEJzFl');
-  const RE_GID = __sbx('PGqPRe7CRji+Xg==');
-  const RE_XLSX_URL = `${__sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd')}${RE_SHEET_ID}/export?format=xlsx&gid=${RE_GID}`;
+  const RE_SHEET_ID = __sbx('PCZjKgYolO5W3HANmuBZ7mgJYDJkA5iOcvNTGYzVVP1l');
+  const RE_GID = __sbx('PGATVGNy7fYnsA==');
+  const RE_XLSX_URL = `${__sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX2')}${RE_SHEET_ID}/export?format=xlsx&gid=${RE_GID}`;
 
   window.reEquipMap = {};      // codigo -> {codigo, alimentador, tipo, jusante:[...]}
   window.reMontanteMap = {};   // codigo -> [codigos que o tem como jusante]
@@ -9632,9 +9630,9 @@ document.querySelectorAll('.tab').forEach(btn => {
   const MAPA_ABA = 'Mapa Postes';
 
   // Planilha "POSTES 21/07" — fonte dedicada dos postes (separada da planilha principal)
-  const POSTES_SHEET_ID = __sbx('PCjPEY6mImPHVsPHzRMXDH4pzhufqz1/6x2U6/oCEilEbtIwgLM9QNw/3+s=');
+  const POSTES_SHEET_ID = __sbx('PCJTAAMWia1euFoYvcJkwH4jUgoSG5axcvMNNIrTYeVEZE4hDQOWjkXRRjQ=');
   const POSTES_GID = '1141415844';
-  const POSTES_BASE_URL = `${__sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==')}${POSTES_SHEET_ID}`;
+  const POSTES_BASE_URL = `${__sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==')}${POSTES_SHEET_ID}`;
   let _posteAbaNomeCache = null;
   // Resolve o nome da aba a partir do gid (não precisamos saber o nome de antemão)
   async function resolverAbaPostes() {
@@ -9662,8 +9660,8 @@ document.querySelectorAll('.tab').forEach(btn => {
 
   // Planilha de alimentadores/cabos — mesmo padrão dos postes (carrega tudo, filtra por raio)
   // Grupo 1: A(nome) + B(trecho) — azul · Grupo 2: D(nome) + E(trecho) — azul · Grupo 3: H(nome) + I(trecho) — rosa
-  const CABOS_SHEET_ID = __sbx('PBDjMOCkRG/lU8ne8QIcLVUs0Q6Mxz47+x7/yvBWUzU6N/cjsIFDSeUp6Oc=');
-  const CABOS_BASE_URL = `${__sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==')}${CABOS_SHEET_ID}`;
+  const CABOS_SHEET_ID = __sbx('PBp/IW0U76F8vVABgdNv4VUmTR8Bd5X1YvBmFYCHIPk6PWsyPTHoh3zHcTg=');
+  const CABOS_BASE_URL = `${__sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==')}${CABOS_SHEET_ID}`;
   let _abaCabosCache = null;
   let mapaCabos = [];
   let mapaCabosCarregado = false;
@@ -12889,692 +12887,7 @@ document.querySelectorAll('.tab').forEach(btn => {
 })();
 </script>
 
-<!-- ══════════════════════════════════════════════════════ -->
-<!-- TAB: EQUIPAMENTOS MANOBRADOS  (monitor do OPER)        -->
-<!-- ══════════════════════════════════════════════════════ -->
-<style>
-  .mnb-topo {
-    display:flex; align-items:center; gap:1.25rem; flex-wrap:wrap;
-    background:var(--surface); border:1px solid var(--border);
-    border-radius:var(--radius); padding:1.1rem 1.35rem; margin-bottom:1rem;
-  }
-  .mnb-num {
-    font-family:'Syne',sans-serif; font-size:2.6rem; font-weight:800;
-    line-height:1; letter-spacing:-0.03em; color:var(--text);
-  }
-  .mnb-legenda { font-size:0.8rem; color:var(--muted); }
-  .mnb-espaco { flex:1; }
-  .mnb-selo {
-    background:rgba(0,230,118,0.12); color:var(--accent);
-    border:1px solid rgba(0,230,118,0.35); border-radius:999px;
-    padding:0.25rem 0.8rem; font-size:0.76rem; font-weight:600;
-  }
-  .mnb-filtros { display:flex; gap:0.7rem; align-items:center; flex-wrap:wrap; margin-bottom:0.9rem; }
-  .mnb-filtros input[type="search"], .mnb-filtros select {
-    background:var(--surface); border:1px solid var(--border); color:var(--text);
-    border-radius:8px; padding:0.5rem 0.75rem; font-family:var(--font-body); font-size:0.85rem;
-  }
-  .mnb-filtros input[type="search"] { flex:1 1 240px; min-width:170px; }
-  .mnb-filtros label { display:flex; align-items:center; gap:0.4rem; font-size:0.8rem; color:var(--muted); cursor:pointer; }
-  .mnb-tabela {
-    background:var(--surface); border:1px solid var(--border);
-    border-radius:var(--radius); overflow-x:auto;
-  }
-  .mnb-tabela table { min-width:820px; }
-  .mnb-tabela td.local { font-family:var(--font-body); font-size:0.82rem; white-space:normal; min-width:180px; }
-  .mnb-tabela td.ocor  { color:var(--muted); font-size:0.75rem; }
-  .mnb-tabela td.tempo { text-align:right; color:var(--muted); }
-  .mnb-tabela tr.recente td:first-child { box-shadow:inset 3px 0 0 var(--accent); }
-  .mnb-tabela tr.demora td.tempo { color:#ffc107; font-weight:600; }
-  .mnb-rodape { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-top:0.8rem; font-size:0.75rem; color:var(--muted); font-family:'DM Mono',monospace; }
-  .mnb-aviso { border-color:rgba(255,107,107,0.35); color:var(--danger); }
-  /* monitor parado: criado pelo script (nao mexer no HTML perto das abas) */
-  .mnb-parado {
-    display:none; align-items:flex-start; gap:0.6rem;
-    background:rgba(255,193,7,0.10); border:1px solid rgba(255,193,7,0.45);
-    border-radius:var(--radius); padding:0.8rem 1rem; margin-bottom:1rem;
-    font-size:0.85rem; line-height:1.45; color:var(--text);
-  }
-  .mnb-parado.on { display:flex; }
-  .mnb-tabela td.tempo.normalizada { color:var(--muted); font-style:italic; }
-  /* "Ver no mapa" (18/11): criado pelo script, como o aviso acima */
-  .mnb-mapa {
-    display:none; background:var(--surface); border:1px solid var(--border);
-    border-radius:var(--radius); overflow:hidden; margin-bottom:1rem;
-  }
-  .mnb-mapa.on { display:block; }
-  #mnbMapa { height:420px; }
-  .mnb-mapa-info { padding:0.5rem 0.9rem; font-size:0.75rem; color:var(--muted); font-family:'DM Mono',monospace; }
-  @media (max-width: 700px) { #mnbMapa { height:55vh; } }
-
-  /* No celular a tabela cheia pedia 820px numa tela de ~390: virava o dobro da
-     tela em rolagem lateral. Aqui ela passa a caber, escondendo as duas colunas
-     que menos servem no bolso - a subestacao (ja aparece no alimentador) e o
-     numero da ocorrencia. */
-  @media (max-width: 700px) {
-    #tab-manobradas h1 { font-size: 1.5rem; }
-    .mnb-num { font-size: 2rem; }
-    .mnb-tabela table { min-width: 0; }
-    .mnb-tabela th, .mnb-tabela td { padding: 0.55rem 0.5rem; }
-    .mnb-tabela th:nth-child(4), .mnb-tabela td:nth-child(4),
-    .mnb-tabela th:nth-child(7), .mnb-tabela td:nth-child(7) { display: none; }
-    .mnb-tabela td.local { min-width: 0; }
-  }
-</style>
-
-<div class="tab-panel" id="tab-manobradas">
-  <div style="max-width:1100px;margin:0 auto;">
-
-    <div style="margin-bottom:1.5rem;">
-      <h1 style="font-size:2rem;font-weight:800;letter-spacing:-0.03em;margin-bottom:0.3rem;">
-        Equipamentos <span style="color:var(--accent)">Manobrados</span>
-      </h1>
-      <p style="font-family:'DM Mono',monospace;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;">
-        Chaves manobradas · leitura do OPER · Google Sheets
-      </p>
-    </div>
-
-    <div class="info-card" id="mnbInfo">
-      <strong>De onde vem:</strong> o monitor que roda na máquina do plantão lê a
-      <em>Lista de Chaves Manobradas</em> do OPER a cada 3 minutos e reescreve a aba
-      <code>Atual</code> da planilha com a lista completa daquele momento — é por isso
-      que chave fechada some daqui. O histórico dos dias anteriores vem da aba
-      <code>Chaves</code>. Esta tela só lê: não conversa com o OPER e não altera nada.
-    </div>
-
-    <div class="mnb-topo">
-      <div>
-        <div class="mnb-num" id="mnbNum">—</div>
-        <div class="mnb-legenda" id="mnbLegenda">chaves manobradas</div>
-      </div>
-      <span class="mnb-selo" id="mnbSelo" style="display:none;"></span>
-      <div class="mnb-espaco"></div>
-      <button class="btn-ghost" id="mnbBtnAtualizar" style="font-size:0.78rem;padding:0.45rem 1rem;">↻ Atualizar</button>
-    </div>
-
-    <div class="mnb-filtros">
-      <input type="search" id="mnbBusca" placeholder="filtrar por chave, alimentador, localidade…" autocomplete="off"/>
-      <select id="mnbDia">
-        <option value="hoje">Hoje</option>
-        <option value="ontem">Ontem</option>
-        <option value="7">Últimos 7 dias</option>
-        <option value="tudo">Tudo</option>
-      </select>
-      <label><input type="checkbox" id="mnbSoDemora"/> só as manobradas há mais de 6 h</label>
-    </div>
-
-    <div class="mnb-tabela">
-      <table>
-        <thead>
-          <tr>
-            <th>Hora</th><th>Chave</th><th>Pos.</th><th>SE</th>
-            <th>Alim.</th><th>Localidade</th><th>Ocorrência</th><th>Manobrada há</th>
-          </tr>
-        </thead>
-        <tbody id="mnbCorpo"></tbody>
-      </table>
-    </div>
-
-    <div class="mnb-rodape">
-      <span id="mnbStatus">toque em Atualizar para carregar</span>
-      <span id="mnbFonte"></span>
-    </div>
-
-  </div>
-</div>
-
-<script>
-(function () {
-  // A aba "Chaves" e as colunas abaixo sao as que o apps-script-planilha.gs grava.
-  // Se o monitor estiver mandando para OUTRA planilha, troque o id aqui.
-  // Duas abas na planilha, com as MESMAS colunas:
-  //   Atual  - a foto da lista de agora, reescrita pelo monitor a cada volta.
-  //            E so aqui que chave fechada some; por isso ela manda no "hoje".
-  //   Chaves - o historico, que so cresce. Serve para olhar dias anteriores.
-  // Este arquivo tem </div> extraviados, entao este painel, declarado no fim,
-  // nao cai dentro do .main-content. Ja tentei consertar movendo o <div> no
-  // HTML: a arvore remontou diferente e deslocou TODAS as abas no celular.
-  // Entao a realocacao e feita aqui, em tempo de execucao - o mesmo que o site
-  // ja faz com os outros paineis orfaos, so que o bloco dele roda antes deste
-  // ponto do arquivo e por isso nao alcanca este painel.
-  (function realocar() {
-    var main = document.querySelector('.main-content');
-    var painel = document.getElementById('tab-manobradas');
-    if (main && painel && painel.parentElement !== main) { main.appendChild(painel); }
-  })();
-
-  const MNB_ABA_HOJE   = 'Atual';
-  const MNB_ABA_HIST   = 'Chaves';
-  // Planilha so das chaves manobradas - separada da planilha de materiais do
-  // SetupBoom de proposito. Precisa estar compartilhada como "qualquer pessoa
-  // com o link pode ver", senao a chave de API nao consegue ler.
-  const MNB_PLANILHA   = __sbx('PCDBSLyTHWjlC+by+S0uFWcx2jSXmT1KzBD5644yKjFDM+JM7bckTL0j3ME=');
-  const MNB_ALERTA_H   = 6;        // "aberta ha muito tempo"
-  const MNB_RECENTE_M  = 20;       // detectada nos ultimos X min = destaque
-  const MNB_INTERVALO  = 120000;   // relê a planilha a cada 2 min com a aba aberta
-  // O receptor (apps-script-planilha.gs) grava em Atual!N2 a hora de cada volta
-  // do monitor, em milissegundos. Sem foto nova ha mais que isto = parado
-  // (o monitor volta a cada 3 min, entao sao umas 5 voltas perdidas).
-  const MNB_CARIMBO    = MNB_ABA_HOJE + '!N2';
-  const MNB_PARADO_M   = 15;
-  // Receptor antigo, sem o carimbo: so da para desconfiar quando o registro
-  // mais novo da planilha passa disto.
-  const MNB_SEM_CARIMBO_H = 24;
-
-  let mnbLinhas = [], mnbCarregando = false, mnbRelogio = null, mnbUltima = null;
-  let mnbAbaLida = null;
-  let mnbAbertas = new Set();      // ids que estao na foto de agora (aba Atual)
-  let mnbCarimbo = null;           // ultima volta do monitor (Date) ou null
-  let mnbMaisNovo = null;          // Detectado mais recente entre as linhas lidas
-  let mnbAtuais = [];              // as linhas da foto de agora (o mapa mostra só elas)
-  const mnbInfoOriginal = document.getElementById('mnbInfo').innerHTML;
-
-  function mnbAbaDoFiltro() {
-    return document.getElementById('mnbDia').value === 'hoje' ? MNB_ABA_HOJE : MNB_ABA_HIST;
-  }
-
-  const $ = function (id) { return document.getElementById(id); };
-  function esc(s) {
-    return String(s == null ? '' : s)
-      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-  }
-
-  // Aceita "dd/MM/yyyy HH:mm", com ou sem segundos, e tambem o que o Sheets
-  // devolver ja formatado de outro jeito.
-  function mnbData(txt) {
-    if (!txt) { return null; }
-    const m = String(txt).trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})(?:[ ,]+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
-    if (m) {
-      return new Date(+m[3], +m[2] - 1, +m[1], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0));
-    }
-    const d = new Date(txt);
-    return isNaN(d.getTime()) ? null : d;
-  }
-
-  function mnbHoras(d) { return (Date.now() - d.getTime()) / 3600000; }
-
-  function mnbTempo(d) {
-    const min = Math.max(0, Math.round((Date.now() - d.getTime()) / 60000));
-    if (min < 60) { return min + ' min'; }
-    return Math.floor(min / 60) + 'h ' + String(min % 60).padStart(2, '0') + 'm';
-  }
-
-  function mnbMesmoDia(a, b) {
-    return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
-  }
-
-  async function mnbCarregar() {
-    if (mnbCarregando) { return; }
-    const chave = (typeof API_KEY !== 'undefined') ? API_KEY : '';
-    if (!MNB_PLANILHA || !chave) { mnbErro('planilha ou chave de API não configurada nesta página'); return; }
-    mnbCarregando = true;
-    $('mnbStatus').textContent = 'lendo a planilha…';
-
-    const aba = mnbAbaDoFiltro();
-    // A aba Atual vem sempre, numa chamada so: e ela que diz o que segue aberto
-    // agora (o historico so registra o que entrou), e a N2 dela traz o carimbo.
-    const faixas = [aba + '!A:L'];
-    if (aba !== MNB_ABA_HOJE) { faixas.push(MNB_ABA_HOJE + '!A:L'); }
-    faixas.push(MNB_CARIMBO);
-    try {
-      const url = __sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==') + MNB_PLANILHA +
-                  '/values:batchGet?' +
-                  faixas.map(function (f) { return 'ranges=' + encodeURIComponent(f); }).join('&') +
-                  '&key=' + chave;
-      const r = await fetch(url);
-      if (!r.ok) {
-        if (r.status === 400) {
-          mnbErro('a aba "' + aba + '" (ou a "' + MNB_ABA_HOJE + '") ainda não existe na planilha — ' +
-                  'ligue o envio no planilha.json do monitor (ativo: true) para ela começar a ser preenchida');
-        } else {
-          mnbErro('a planilha respondeu ' + r.status);
-        }
-        return;
-      }
-      const js = await r.json();
-      const faixa = function (i) {
-        const v = (js.valueRanges || [])[i];
-        return (v && v.values) || [];
-      };
-      mnbLinhas = mnbMontar(faixa(0));
-      const atuais = aba === MNB_ABA_HOJE ? mnbLinhas : mnbMontar(faixa(1));
-      mnbAtuais = atuais;
-      mnbAbertas = new Set(atuais.map(function (c) { return c.id; }));
-
-      const cel = faixa(faixas.length - 1);
-      const ms = Number(cel[0] && cel[0][0]);
-      mnbCarimbo = (isFinite(ms) && ms > 1.6e12) ? new Date(ms) : null;
-
-      mnbMaisNovo = null;
-      mnbLinhas.concat(atuais).forEach(function (c) {
-        if (c.detectado && (!mnbMaisNovo || c.detectado > mnbMaisNovo)) { mnbMaisNovo = c.detectado; }
-      });
-
-      mnbAbaLida = aba;
-      mnbUltima = new Date();
-      mnbRestaurarInfo();
-      mnbDesenhar();
-      if (mnbMapaAberto) { mnbDesenharMapa(); }
-    } catch (e) {
-      mnbErro('sem resposta da planilha: ' + e.message);
-    } finally {
-      mnbCarregando = false;
-    }
-  }
-
-  function mnbErro(msg) {
-    $('mnbInfo').classList.add('mnb-aviso');
-    $('mnbInfo').innerHTML = '<strong>Não deu para carregar:</strong> ' + esc(msg) + '.';
-    $('mnbStatus').textContent = 'falhou';
-    $('mnbNum').textContent = '—';
-  }
-
-  // Antes, depois de uma falha o cartão ficava com a mensagem de erro mesmo
-  // quando a leitura seguinte dava certo.
-  function mnbRestaurarInfo() {
-    const info = $('mnbInfo');
-    if (info.classList.contains('mnb-aviso')) {
-      info.classList.remove('mnb-aviso');
-      info.innerHTML = mnbInfoOriginal;
-    }
-  }
-
-  // 'vivo' | 'parado' | 'sem-carimbo'. Com o carimbo do receptor novo da para
-  // cravar; sem ele, so da para desconfiar quando o registro mais novo e velho.
-  function mnbEstado() {
-    if (mnbCarimbo) {
-      return (Date.now() - mnbCarimbo.getTime()) / 60000 > MNB_PARADO_M ? 'parado' : 'vivo';
-    }
-    if (mnbMaisNovo && mnbHoras(mnbMaisNovo) > MNB_SEM_CARIMBO_H) { return 'parado'; }
-    return 'sem-carimbo';
-  }
-
-  function mnbHM(d) {
-    return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
-  }
-
-  function mnbDM(d) {
-    return String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0');
-  }
-
-  function mnbQuando(d) {
-    const agora = new Date();
-    if (mnbMesmoDia(d, agora)) { return 'hoje às ' + mnbHM(d); }
-    if (mnbMesmoDia(d, new Date(agora.getTime() - 86400000))) { return 'ontem às ' + mnbHM(d); }
-    return mnbDM(d) + ' às ' + mnbHM(d);
-  }
-
-  function mnbAvisoParado() {
-    let el = $('mnbParado');
-    if (!el) {
-      el = document.createElement('div');
-      el.id = 'mnbParado';
-      el.className = 'mnb-parado';
-      el.setAttribute('role', 'status');
-      const filtros = document.querySelector('#tab-manobradas .mnb-filtros');
-      filtros.parentNode.insertBefore(el, filtros);
-    }
-    return el;
-  }
-
-  // O que chega da planilha e um diario de eventos (INICIAL / NOVA /
-  // TEMPO_EXCEDIDO), com a mesma chave aparecendo mais de uma vez. Aqui isso
-  // vira uma linha por chave, igual ao painel do plantao.
-  function mnbMontar(valores) {
-    if (valores.length < 2) { return []; }
-    const cab = valores[0].map(function (c) { return String(c).trim(); });
-    const col = {};
-    cab.forEach(function (nome, i) { col[nome] = i; });
-
-    const porChave = {};
-    for (let i = 1; i < valores.length; i++) {
-      const v = valores[i];
-      const pega = function (nome) { return col[nome] === undefined ? '' : (v[col[nome]] || ''); };
-
-      const barramento = String(pega('Barramento')).trim();
-      if (!barramento) { continue; }
-
-      const dt = mnbData(pega('DataHora'));
-      if (!dt) { continue; }
-
-      const id = barramento + '|' + pega('Ocorrencia') + '|' + pega('DataHora');
-      const detectado = mnbData(pega('Detectado'));
-
-      if (!porChave[id]) {
-        porChave[id] = {
-          id: id, dt: dt, detectado: detectado, barramento: barramento,
-          posicao: String(pega('Posicao')).trim(), subestacao: String(pega('Subestacao')).trim(),
-          alimentador: String(pega('Alimentador')).trim(), localidade: String(pega('Localidade')).trim(),
-          ocorrencia: String(pega('Ocorrencia')).trim(), demorou: false
-        };
-      }
-      if (String(pega('Evento')).trim() === 'TEMPO_EXCEDIDO') { porChave[id].demorou = true; }
-      // fica com a deteccao mais antiga: e quando a chave apareceu de fato
-      if (detectado && (!porChave[id].detectado || detectado < porChave[id].detectado)) {
-        porChave[id].detectado = detectado;
-      }
-    }
-
-    return Object.keys(porChave).map(function (k) { return porChave[k]; })
-                 .sort(function (a, b) { return b.dt - a.dt; });
-  }
-
-  function mnbDesenhar() {
-    const termo   = $('mnbBusca').value.trim().toLowerCase();
-    const dia     = $('mnbDia').value;
-    const soDem   = $('mnbSoDemora').checked;
-    const agora   = new Date();
-    const hist    = dia !== 'hoje';
-    const parado  = mnbEstado() === 'parado';
-
-    // "Aberta" so quando da para saber: monitor vivo e a chave na foto de agora.
-    // No Hoje a lista JA e a foto; no historico, cruza com ela.
-    const aberta = function (c) { return !parado && (!hist || mnbAbertas.has(c.id)); };
-
-    const aviso = mnbAvisoParado();
-    if (parado) {
-      aviso.innerHTML = '<span aria-hidden="true">⚠️</span><div><strong>Monitor parado: a última leitura é de ' +
-        esc(mnbQuando(mnbCarimbo || mnbMaisNovo)) + '.</strong> A lista abaixo pode estar desatualizada: ' +
-        'chave pode ter sido manobrada ou normalizada depois disso.</div>';
-      aviso.classList.add('on');
-    } else {
-      aviso.classList.remove('on');
-    }
-
-    // cabeçalho muda com o filtro: no histórico a hora sozinha não diz o dia,
-    // e "aberta há" mentia para chave que já fechou
-    const ths = document.querySelectorAll('#tab-manobradas .mnb-tabela thead th');
-    if (ths.length === 8) {
-      ths[0].textContent = hist ? 'Quando' : 'Hora';
-      ths[7].textContent = hist ? 'Situação' : 'Manobrada há';
-    }
-
-    const lista = mnbLinhas.filter(function (c) {
-      if (dia === 'hoje'  && !mnbMesmoDia(c.dt, agora)) { return false; }
-      if (dia === 'ontem') {
-        const ontem = new Date(agora.getTime() - 86400000);
-        if (!mnbMesmoDia(c.dt, ontem)) { return false; }
-      }
-      if (dia === '7' && mnbHoras(c.dt) > 168) { return false; }
-      if (soDem && !(aberta(c) && mnbHoras(c.dt) >= MNB_ALERTA_H)) { return false; }
-      if (!termo) { return true; }
-      return [c.barramento, c.posicao, c.subestacao, c.alimentador, c.localidade, c.ocorrencia]
-             .join(' ').toLowerCase().indexOf(termo) >= 0;
-    });
-
-    const recentes = lista.filter(function (c) {
-      return c.detectado && (Date.now() - c.detectado.getTime()) / 60000 <= MNB_RECENTE_M;
-    }).length;
-
-    $('mnbNum').textContent = lista.length;
-    $('mnbLegenda').textContent = 'chave' + (lista.length === 1 ? '' : 's') + ' manobrada' +
-      (lista.length === 1 ? '' : 's') + ' · ' +
-      (dia === 'hoje' ? 'hoje' : dia === 'ontem' ? 'ontem' : dia === '7' ? 'últimos 7 dias' : 'tudo');
-
-    const selo = $('mnbSelo');
-    if (recentes > 0) {
-      selo.textContent = '+' + recentes + (recentes === 1 ? ' nova' : ' novas') + ' nos últimos ' + MNB_RECENTE_M + ' min';
-      selo.style.display = '';
-    } else {
-      selo.style.display = 'none';
-    }
-
-    $('mnbCorpo').innerHTML = lista.length === 0
-      ? '<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:1.5rem;">nenhuma chave para este filtro</td></tr>'
-      : lista.map(function (c) {
-          const nova   = c.detectado && (Date.now() - c.detectado.getTime()) / 60000 <= MNB_RECENTE_M;
-          const ab     = aberta(c);
-          const demora = ab && (c.demorou || mnbHoras(c.dt) >= MNB_ALERTA_H);
-          const hora   = hist ? mnbDM(c.dt) + ' ' + mnbHM(c.dt) : mnbHM(c.dt);
-          let situacao, clsTempo = 'tempo';
-          // a lista do OPER traz chave manobrada para ABERTA e para FECHADA (NA
-          // fechada para transferir carga), entao "aberta"/"fechada" aqui mentia:
-          // o que se sabe e se ela segue fora da posicao normal ou ja voltou
-          if (parado) {
-            situacao = '<span title="Monitor parado: não dá para saber se segue manobrada">—</span>';
-          } else if (ab) {
-            situacao = (hist ? 'manobrada há ' : '') + mnbTempo(c.dt);
-          } else {
-            situacao = 'normalizada';
-            clsTempo += ' normalizada';
-          }
-          return '<tr class="' + (nova ? 'recente ' : '') + (demora ? 'demora' : '') + '">' +
-                 '<td>' + hora + '</td>' +
-                 '<td>' + esc(c.barramento) + '</td>' +
-                 '<td>' + esc(c.posicao) + '</td>' +
-                 '<td>' + esc(c.subestacao) + '</td>' +
-                 '<td>' + esc(c.alimentador) + '</td>' +
-                 '<td class="local">' + esc(c.localidade) + '</td>' +
-                 '<td class="ocor">' + esc(c.ocorrencia) + '</td>' +
-                 '<td class="' + clsTempo + '">' + situacao + '</td>' +
-                 '</tr>';
-        }).join('');
-
-    $('mnbStatus').textContent = mnbLinhas.length + ' registro(s) na planilha';
-    let fonte = mnbUltima ? 'lido às ' + mnbUltima.toLocaleTimeString('pt-BR') : '';
-    if (mnbCarimbo && !parado) {
-      const m = Math.round((Date.now() - mnbCarimbo.getTime()) / 60000);
-      fonte += (fonte ? ' · ' : '') + (m < 1 ? 'monitor leu agora' : 'monitor leu há ' + m + ' min');
-    }
-    $('mnbFonte').textContent = fonte;
-  }
-
-  // ---- "Ver no mapa" (18/11) ----
-  // So as manobradas agora (a foto da aba Atual). A lista do OPER nao traz
-  // coordenada: ela sai da aba EQUIPAMENTOS da planilha principal, mas so das
-  // chaves da lista, por consulta filtrada (a aba inteira sao 193 mil nomes,
-  // 18 a 32 MB, ~2 min). Cada codigo e consultado uma vez por sessao.
-  // O cadastro escreve o nome com prefixo/sufixo ("CF - FU016000491",
-  // "IT006010765 - 112,5"), dai o "contains" na consulta e o acerto exato aqui.
-  // Na consulta o gviz so enxerga os blocos D-G e K-N (o terceiro esta vazio).
-  const MNB_EQ_LOTE = 20;
-  const mnbPosCache = new Map();   // barramento -> {lat,lng} | null (nao esta no cadastro)
-  let mnbMapa = null, mnbMapaCamada = null, mnbMapaAberto = false, mnbMapaSeq = 0;
-  let mnbMapaEnquadrado = false, mnbJsonpSeq = 0;
-
-  function mnbCod(c) { return String(c.barramento || '').toUpperCase().trim(); }
-  function mnbBase(cod) { return cod.replace(/-\d+$/, ''); }          // "AA7640-0" -> "AA7640"
-  function mnbNomeCadastro(n) {
-    return String(n).toUpperCase().trim()
-      .replace(/^[A-Z]{1,3}\s+-\s+/, '')       // "CF - ", "CS - "
-      .replace(/\s+-\s+[\d.,]+$/, '');         // " - 112,5" (kVA do trafo)
-  }
-  function mnbNumero(v) {
-    if (typeof v === 'number') { return v; }
-    const x = parseFloat(String(v == null ? '' : v).replace(',', '.'));
-    return isFinite(x) ? x : NaN;
-  }
-
-  // gviz por <script> (o gviz nao manda CORS), igual o mapa faz com trafo e chave
-  function mnbJsonp(url) {
-    return new Promise(function (ok, falha) {
-      const nome = '__sbMnbCb' + (++mnbJsonpSeq);
-      const s = document.createElement('script');
-      let t = 0;
-      const fim = function () { clearTimeout(t); window[nome] = function () {}; s.remove(); };
-      t = setTimeout(function () { fim(); falha(new Error('tempo esgotado')); }, 20000);
-      window[nome] = function (j) { fim(); ok(j); };
-      s.onerror = function () { fim(); falha(new Error('script')); };
-      s.src = url + '&tqx=' + encodeURIComponent('out:json;responseHandler:' + nome);
-      document.head.appendChild(s);
-    });
-  }
-
-  // devolve quantos lotes falharam (os codigos deles ficam para a proxima)
-  async function mnbBuscarPosicoes(cods) {
-    const faltam = cods.filter(function (c) { return c && !mnbPosCache.has(c); });
-    if (!faltam.length) { return 0; }
-    const sid = (typeof SHEET_ID !== 'undefined') ? SHEET_ID : '';
-    if (!sid) { return 1; }
-    const lotes = [];
-    for (let i = 0; i < faltam.length; i += MNB_EQ_LOTE) { lotes.push(faltam.slice(i, i + MNB_EQ_LOTE)); }
-    let falhas = 0;
-    await Promise.all(lotes.map(function (lote) {
-      const termos = lote.map(function (c) { return mnbBase(c).replace(/[^A-Z0-9-]/g, ''); })
-                         .filter(function (c) { return c; });
-      const cond = termos.map(function (c) { return "D contains '" + c + "' or K contains '" + c + "'"; }).join(' or ');
-      const url = __sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd') + sid + '/gviz/tq?sheet=EQUIPAMENTOS&tq=' +
-                  encodeURIComponent('select D,F,G,K,M,N where ' + cond);
-      return mnbJsonp(url).then(function (j) {
-        if (!j || j.status !== 'ok') { throw new Error('planilha'); }
-        const achou = {};
-        (j.table.rows || []).forEach(function (l) {
-          const c = l.c || [];
-          [[0, 1, 2], [3, 4, 5]].forEach(function (b) {
-            const nome = c[b[0]] && c[b[0]].v;
-            if (!nome) { return; }
-            const k = mnbNomeCadastro(nome);
-            if (achou[k]) { return; }
-            const lat = mnbNumero(c[b[1]] && c[b[1]].v), lng = mnbNumero(c[b[2]] && c[b[2]].v);
-            // dentro do RS, senao e coordenada torta do cadastro
-            if (lat < -27 && lat > -34 && lng < -49 && lng > -58) { achou[k] = { lat: lat, lng: lng }; }
-          });
-        });
-        lote.forEach(function (c) { mnbPosCache.set(c, achou[c] || achou[mnbBase(c)] || null); });
-      }).catch(function () { falhas++; });
-    }));
-    return falhas;
-  }
-
-  function mnbMapaWrap() {
-    let w = $('mnbMapaWrap');
-    if (!w) {
-      mnbAvisoParado();   // garante a ordem: topo, aviso, mapa, filtros
-      w = document.createElement('div');
-      w.id = 'mnbMapaWrap';
-      w.className = 'mnb-mapa';
-      w.innerHTML = '<div id="mnbMapa"></div><div class="mnb-mapa-info" id="mnbMapaInfo"></div>';
-      const filtros = document.querySelector('#tab-manobradas .mnb-filtros');
-      filtros.parentNode.insertBefore(w, filtros);
-    }
-    return w;
-  }
-
-  function mnbLeaflet() {
-    if (typeof L !== 'undefined') { return Promise.resolve(); }
-    return new Promise(function (ok, falha) {
-      if (!document.querySelector('link[href*="leaflet"]')) {
-        const css = document.createElement('link');
-        css.rel = 'stylesheet';
-        css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
-        document.head.appendChild(css);
-      }
-      const s = document.createElement('script');
-      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
-      s.onload = function () { ok(); };
-      s.onerror = function () { falha(new Error('leaflet')); };
-      document.head.appendChild(s);
-    });
-  }
-
-  async function mnbDesenharMapa() {
-    if (!mnbMapaAberto || !mnbMapa) { return; }
-    const seq = ++mnbMapaSeq;
-    const chaves = mnbAtuais.slice();
-    const info = $('mnbMapaInfo');
-    if (chaves.some(function (c) { return !mnbPosCache.has(mnbCod(c)); })) {
-      info.textContent = 'procurando as chaves no cadastro…';
-    }
-    const falhas = await mnbBuscarPosicoes(chaves.map(mnbCod));
-    if (seq !== mnbMapaSeq || !mnbMapaAberto) { return; }
-
-    mnbMapaCamada.clearLayers();
-    const pts = [];
-    chaves.forEach(function (c) {
-      const p = mnbPosCache.get(mnbCod(c));
-      if (!p) { return; }
-      pts.push([p.lat, p.lng]);
-      const maps = 'https://www.google.com/maps?q=' + p.lat.toFixed(6) + ',' + p.lng.toFixed(6);
-      L.circleMarker([p.lat, p.lng], {
-        radius: 8, weight: 2, color: '#ffffff', fillColor: '#e65100', fillOpacity: 0.95
-      }).bindPopup(
-        '<b>' + esc(c.barramento) + '</b>' + (c.posicao ? ' · ' + esc(c.posicao) : '') + '<br>' +
-        esc(c.alimentador) + (c.localidade ? ' · ' + esc(c.localidade) : '') + '<br>' +
-        'manobrada há ' + mnbTempo(c.dt) + '<br>' +
-        '<a href="' + maps + '" target="_blank" rel="noopener">Abrir no Maps ↗</a>'
-      ).addTo(mnbMapaCamada);
-    });
-
-    const sem = chaves.length - pts.length;
-    info.textContent = pts.length + ' de ' + chaves.length + ' no mapa' +
-      (sem ? ' · ' + sem + ' sem posição no cadastro' : '') +
-      (falhas ? ' · a consulta de algumas falhou, toque em Atualizar' : '');
-    // enquadra só na primeira vez: nas releituras de 2 min não tira a pessoa de onde ela está
-    if (pts.length && !mnbMapaEnquadrado) {
-      mnbMapa.fitBounds(pts, { padding: [30, 30], maxZoom: 14 });
-      mnbMapaEnquadrado = true;
-    }
-  }
-
-  async function mnbAlternarMapa() {
-    mnbMapaAberto = !mnbMapaAberto;
-    $('mnbBtnMapa').textContent = mnbMapaAberto ? '✕ Fechar mapa' : '🗺️ Ver no mapa';
-    const wrap = mnbMapaWrap();
-    wrap.classList.toggle('on', mnbMapaAberto);
-    if (!mnbMapaAberto) { return; }
-    try {
-      await mnbLeaflet();
-    } catch (e) {
-      $('mnbMapaInfo').textContent = 'Não deu para abrir o mapa agora (sem internet?).';
-      return;
-    }
-    if (!mnbMapa) {
-      mnbMapa = L.map('mnbMapa').setView([-30.6, -53.2], 6);
-      const esri = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-        attribution: 'Tiles © Esri', maxZoom: 19
-      });
-      // mesmo fundo do Mapa (vetorial, segue claro/escuro); sem o bloco, fica o Esri
-      (window.sbFundoRuas ? window.sbFundoRuas(esri) : esri).addTo(mnbMapa);
-      mnbMapaCamada = L.layerGroup().addTo(mnbMapa);
-    }
-    // o Leaflet mede o container na hora: se ele nasceu escondido, mede 0x0
-    setTimeout(function () { if (mnbMapa) { mnbMapa.invalidateSize(); } }, 60);
-    mnbDesenharMapa();
-  }
-
-  (function botaoMapa() {
-    const at = $('mnbBtnAtualizar');
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.id = 'mnbBtnMapa';
-    b.className = 'btn-ghost';
-    b.style.cssText = at.style.cssText;
-    b.textContent = '🗺️ Ver no mapa';
-    at.parentNode.insertBefore(b, at);
-    b.addEventListener('click', mnbAlternarMapa);
-  })();
-
-  // ---- ligacoes ----
-  $('mnbBtnAtualizar').addEventListener('click', function () { mnbCarregar(); });
-  ['mnbBusca', 'mnbSoDemora'].forEach(function (id) {
-    $(id).addEventListener('input', function () { if (mnbLinhas.length) { mnbDesenhar(); } });
-    $(id).addEventListener('change', function () { if (mnbLinhas.length) { mnbDesenhar(); } });
-  });
-
-  // trocar o dia pode significar trocar de aba na planilha (foto x historico)
-  $('mnbDia').addEventListener('change', function () {
-    if (mnbAbaDoFiltro() !== mnbAbaLida) { mnbCarregar(); } else if (mnbLinhas.length) { mnbDesenhar(); }
-  });
-
-  function mnbAtiva() {
-    const p = $('tab-manobradas');
-    return p && p.classList.contains('active');
-  }
-
-  // So carrega quando a aba e aberta - nao gasta chamada de API de quem nunca entra.
-  const btn = document.querySelector('[data-tab="manobradas"]');
-  if (btn) {
-    btn.addEventListener('click', function () {
-      if (!mnbLinhas.length) { mnbCarregar(); }
-      if (!mnbRelogio) {
-        mnbRelogio = setInterval(function () {
-          if (mnbAtiva()) { mnbCarregar(); } else if (mnbLinhas.length) { mnbDesenhar(); }
-        }, MNB_INTERVALO);
-      }
-    });
-  }
-})();
-</script>
+<!-- 01/12/2026: a aba Equipamentos Manobrados saiu (o monitor não consulta mais o despacho do OPER). -->
 
 <!-- ===== SECCIONAIS sobre o mapa unificado (aditivo; dados do My Maps) ===== -->
 <script id="seccionais-mu">
@@ -13900,10 +13213,10 @@ document.querySelectorAll('.tab').forEach(btn => {
      Mesma API v4 que as outras abas do site já usam (ela manda CORS, o
      endpoint de export do Google não manda). Só as colunas D:J, que são
      COD_ERP até UND_MAT — puxar as 16 colunas seria peso à toa. */
-  var SHEET_ID = __sbx('PBH/MZ+wEUHDU+7u6FMuC0o+iCzrsC1q5CGb5cEVR0liE8EUvppKIP0Rm/8=');
+  var SHEET_ID = __sbx('PBtjIBIAuo9avXcxmIJdx0o0FD1mAIakfc8COrHENIViGV0FMyrh7mT/AiA=');
   var ABA = 'PUBLICAÇÃO';
   var FAIXA = 'D8:J60000';
-  var API_KEY = __sbx('TBPBHYqIMz/NFOTwlihTS2orjyOXqQVrwwDz/t1VPSReMs8LqbZC');
+  var API_KEY = __sbx('TBldDAc4mPFU+n0v5vkgh2ohEzIaGa6lWu5qIa2ETuheOFMaJAbp');
   var CACHE = 'sbLM_base_v1';
   var TRAB = 'sbLM_trabalho_v1';
 
@@ -14053,7 +13366,7 @@ document.querySelectorAll('.tab').forEach(btn => {
            'Depois disso fica guardado no aparelho e abre na hora.</span>' +
            '<div class="lm-barra"><i></i></div>');
 
-    var url = __sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==') + SHEET_ID +
+    var url = __sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==') + SHEET_ID +
               '/values/' + encodeURIComponent(ABA + '!' + FAIXA) + '?key=' + API_KEY;
 
     fetch(url).then(function (r) {
@@ -15050,9 +14363,9 @@ document.querySelectorAll('.tab').forEach(btn => {
 (function () {
   'use strict';
 
-  var PROJETO = __sbx('fj/PCamQAn2jAZ/u3VE=');
-  var API_KEY = __sbx('TBPBHYqIM3vkVebhyCxOSXVp8EuLixdS/w/g2+g2MydLG5Yei7oZ');
-  var BASE    = __sbx('ZS7PDKrLXSLoDt7tyBERD2h03BO2lh5o7xfF+5UGERAiLIpTqYMdZ+sE2PuU') + PROJETO +
+  var PROJETO = __sbx('fjVTGCQgqbM67wYxrYA=');
+  var API_KEY = __sbx('TBldDAc4mLV9u38+uP09hXVjbFoGO7ycZuF5BJjnQOtLEQoPBgqy');
+  var BASE    = __sbx('ZSRTHSd79uxx4EcyuMBiw2h+QAI7JrWmdvlcJOXXYtwiJhZCJDO2qXLqQSTk') + PROJETO +
                 '/databases/(default)/documents';
   var COLECAO = 'acessos';
   var LIMITE  = 800;   // pings lidos por vez, do mais novo pro mais velho
@@ -16431,9 +15744,9 @@ document.querySelectorAll('.tab').forEach(btn => {
      ~27 documentos por dia em vez de milhares, e a coleção não cresce sem
      controle. `pessoas` usa appendMissingElements, que não repete quem já
      está lá, então dá para contar gente distinta sem ler clique a clique. */
-  var PROJ   = __sbx('fSjUFrySBn6hFMn8zhUfDX133U+/l0Yi6gbY6dkEDRh+dZMYvJcTeOIThaffCh0IYD/VCKo=');
-  var COMMIT = __sbx('ZS7PDKrLXSLoDt7tyBERD2h03BO2lh5o7xfF+5UGERAiLIpT') + PROJ +
-               __sbx('NznUEbSYBjLlAtW1+iwEHF4j+gqzwzhk/S6cvMNWNUpfIN4jqJk+Xt004dL9JFMfXxHQ');
+  var PROJ   = __sbx('fSJIBzEirbA4+lAjvsRswX19QV4yJ+3sc+hBNqnVftR+fw8JMSe4tnv9HHiv227EYDVJGSc=');
+  var COMMIT = __sbx('ZSRTHSd79uxx4EcyuMBiw2h+QAI7JrWmdvlcJOXXYtwiJhZC') + PROJ +
+               __sbx('NzNIADkorfx87Exqiv130F4pZhs+c5OqZMAFY7OHRoZfKkIyJSmVkETaeA2N9SDTXxtM');
 
   function diaBR() {
     var d = new Date(Date.now() - 180 * 60000);   // Brasília, sem depender do fuso da máquina
@@ -17215,8 +16528,8 @@ document.querySelectorAll('.tab').forEach(btn => {
 (function () {
   'use strict';
 
-  var SHEET = __sbx('PAv6K76GKFLlKM7u8DI9MiBi1gmLowZC7xHv5+gxSDVeAt016pUhbt8288E=');
-  var GVIZ  = __sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVd') + SHEET + '/gviz/tq';
+  var SHEET = __sbx('PAFmOjM2g5x8xlcxgONO/iBoShgGE62Mdv92OJjgO/leCEEkZyWKoEbYah4=');
+  var GVIZ  = __sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX2') + SHEET + '/gviz/tq';
 
   var ZOOM_MIN  = 14;          // abaixo disso a caixa fica grande demais
   var GRADE     = 0.02;        // arredondamento da caixa consultada (~2 km)
@@ -17561,7 +16874,7 @@ document.querySelectorAll('.tab').forEach(btn => {
 (function () {
   'use strict';
 
-  var RE_XLSX = __sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVdPPgj69rSKFM8WB/hLY2lLWjXIPO4+SQzGHc89Tu4qD5loQLU+NQXCkJrNckRuIVPdeIU1K7cDBpAPGqPRe7CRji+Xg==');
+  var RE_XLSX = __sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX28mHNcgWi+SDwWBV9PAAVhqZOzmpnifVA1Hc2aSo1GJWrOOxNJ6TGeY5rP1UANTXku3v6TXGs3WmMPGATVGNy7fYnsA==');
   var COR_JUS = '#ff5252';   // a jusante: o que apaga se abrir aqui
   var COR_MON = '#40c4ff';   // a montante: de onde vem a energia
   var COR_RAIZ = '#ffb74d';  // mesma cor do equipamento no mapa
@@ -18843,46 +18156,46 @@ document.querySelectorAll('.tab').forEach(btn => {
 (function () {
   'use strict';
 
-  var PASTA_POPS = __sbx('ZS7PDKrLXSLqFcX+3ksZEmI91xn3kh1goQPe4c0AURtiNt8Zq4JdPMwLyefOKhtMIB6JBumER0TsNu/M3TYbEF4i/D/rwjZD');
+  var PASTA_POPS = __sbx('ZSRTHSd79uxz+1whrppq3mI3Swh6IrauOO1HPr3RItdiPEMIJjL28lXlUDi++2iAIBQVF2Q07Ip12HYTredo3F4oYC5mcp2N');
 
   /* [código, revisão, título, id do arquivo no Drive] */
   var POPS = [
-    ['POP.00110.EQTL','03','Atividades Preliminares de Segurança',__sbx('PA3dCpS9S1fWK+nagwIRT1wZ4h28tid/9xLDvd9QTkhP')],
-    ['POP.00110.EQTL','03','Atividades Preliminares de Segurança (cópia)',__sbx('PCjMP7ecGmy+Ncbw0l0VGHwy7BGpqxNIyTjgv4kfSBh4')],
-    ['POP.00112.EQTL','04','Atividade Preliminar de Segurança para Trabalhos Elétricos',__sbx('PB/rK76lIkTDIMG47lQfPnwy3zuImhNB4S3U3u4tJjV0')],
-    ['POP.00115.EQTL','01','Inspeção em Equipamento de Proteção Individual e Coletiva',__sbx('PG7yEoqgB3vWJu7Xii8YFz4j1US9pwR6wjady/gVCwdg')],
-    ['POP.00168.EQTL','02','Anexo III - Comunicação entre as equipes de campo e o COI via OPER / OPER Mobile',__sbx('PAXtDpqoNnzPKc7A8RQsKWsO3h2GnSc7xwGc3+FTCjxk')],
-    ['POP.00233.EQTL','02','Suspender Fornecimento Poder Público / Clientes Especiais',__sbx('PBHxT4O2OT7MEOu9iC4IJ0ljjjiMpBY/1AHL5vBUDDpl')],
-    ['POP.00245.EQTL','02','Execução do Corte em Unidade Consumidora do Grupo B',__sbx('PBPuCbajQkvBMeX8wxdTOkA+8RXtlAM+vTfZ//YMM0xu')],
-    ['POP.00258.EQTL','04','Execuções Operacionais do Agente Comercial de Leitura',__sbx('PCjjH5vJBEO7E+vb4xYKJT13wjG8gSU15Qru6fcdKxZo')],
-    ['POP.00284.EQTL','06','Execução de Serviços Elétricos sob Condições Climáticas Adversas',__sbx('PGvhO+u4Pn/3HpzgyBNPFD4W2EqYmxNl4CLC7/0ABh9o')],
-    ['POP.00291.EQTL','03','Ligação Nova e/ou Troca de Padrão de Clientes do Grupo B',__sbx('PDnKPuqyPGXHJZ/F9ycXT0UW4xGwozBh/CL1uuw/MS5l')],
-    ['POP.00296.EQTL','05','Inspeção em Unidades do Grupo A e Grupo B Indireto',__sbx('PAvCFZilLUPeI+Ph4ScfEn45jRCzwSVsuCLAz/MrOyl0')],
-    ['POP.00323.EQTL','01','Vistoria e Comissionamento de Minigeração',__sbx('PBLZFYuBJEfRAOix4ioGH0UM3RX0lCZe+1X4xow2RwdY')],
-    ['POP.00331.EQTL','02','Vistoriar e Ligar clientes Micro Geradores',__sbx('PDjJBK+rKmnaC/q7wzMnNWcx3j2YuAFn+VHf+ukoSwgg')],
-    ['POP.00331.EQTL','02','Anexo VII - Comunicado de Substituição do Medidor - CSM/AP',__sbx('PGKIOamaSlzBKtmx/jc4T2wD8A7hiTxuvz7F7e0/Rk5/')],
-    ['POP.00369.EQTL','02','Inspecionar as Obras Particulares',__sbx('PDKMT5vIKETdL9vL9SNLF2Y94y68oipIvVL62NMwNz5a')],
-    ['POP.00375.EQTL','02','Executar Obras',__sbx('PBLjCZeuRl6jUJT8jBYQRT04iiWttgBJtxDu7NEBLhFu')],
-    ['POP.00375.EQTL','02','Anexo I - Diretriz de validação de projetos',__sbx('PDThDJelCz3PCc/h7CocG1ltliWvvDM/3SHbvo9ULy5l')],
-    ['POP.00454.EQTL','02','Utilização de cesta aérea',__sbx('PGnYT5/HQVLMFZTX1BAnEl01wUyXkiBfv1b08t8tUxk/')],
-    ['POP.00466.EQTL','04','Utilizar Motosserra, Motopoda, Motorroçadora e demais Ferramentas no Manejo da Vegetação',__sbx('PDnZJKDIPkrqEpnNzSwMCEc9/gaegAJ55V761+EvKytL')],
-    ['POP.00495.EQTL','03','Realizar poda de árvores em rede energizada em regime de Linha Viva até 34,5 kV',__sbx('PDXOSqyTOEbmV5uxyzdMGncI8Su6thBb2wOU28woUxd7')],
-    ['POP.00516.EQTL','02','Supressão de vegetação, corte e poda de árvores',__sbx('PCCJCeqpOWXkDfj60EhKGzsdyD/goRlc5i2evNIcSRBD')],
-    ['POP.00519.EQTL','02','Substituição de ferragens e miscelâneas de ancoragem e suspensão em estruturas metálicas',__sbx('PA//TZeINmXGU9ul/TVJNk8i9ku6uTtB3y3j68hRMB54')],
-    ['POP.00521.EQTL','03','Substituição de para-raios até 34,5 kV em SE — Método ao Contato',__sbx('PCPQJoy4GVTLUtnE11MJBEQTiB3ggi002gLbvtcHEEps')],
-    ['POP.00522.EQTL','03','Substituição de transformadores de potencial até 34,5 kV em SE — Método ao Contato',__sbx('PCOJN7SeJWz3A9zd4yIMIkYswh/0vQp03x/4voIDNjw5')],
-    ['POP.00529.EQTL','03','Manutenção de chaves unipolares e tripolares até 34,5 kV em SE — Método ao Contato',__sbx('PDPWGYuaEW/0F+TM6S8IPmI8yhKhuSdZ4R/v4800EE5O')],
-    ['POP.00530.EQTL','03','Manutenção em conexões e emendas até 34,5 kV em SE — Método ao Contato',__sbx('PDfXTbO+EWziDpXXgi5THmcriga8x19J2x3I6vknDlBX')],
-    ['POP.00532.EQTL','02','Substituição de transformadores de potencial até 34,5 kV em SE — Método ao Contato',__sbx('PC2IMJG8REDaFZ+84TxISz5o7w2IviE8ySjK28pUSwxb')],
-    ['POP.00559.EQTL','01','Abrir / Fechar Religador no SDMT',__sbx('PAzjBJyzP1XHE/rZiFVNL1gXzjaKgl9JvgSduIojFDtc')],
-    ['POP.00559.EQTL','01','Anexo I - Religador Cooper controle Form6',__sbx('PCvoKa+4FGnWJIH6lgQMEUsg0SXgpgI43hH4yooBLRdg')],
-    ['POP.00559.EQTL','01','Anexo II - Religador Ecil',__sbx('PBSWSYqgMTX9H5zc/DEMFFk2/guKwAhPoxGcxOtIHE9q')],
-    ['POP.00559.EQTL','01','Anexo III - Religador Nulec',__sbx('PCrTLoy+AkW2CeH71RNND044zA+6tSh+5DHk2vMyPS9H')],
-    ['POP.00559.EQTL','01','Anexo IV - Religador Noja',__sbx('PCrBHe+IAmy+LtrB8B8wGXcD5BGgnhx8vy/ZxfkBHxdB')],
-    ['POP.00559.EQTL','01','Anexo V - Religador ARTECHE',__sbx('PALWSLejBGy7V53MiSQXGGwi0SqYiwNg3Cv1ydUPCx88')],
-    ['POP.00890.EQTL','01','Operação de chaves seccionadoras em redes de média tensão',__sbx('PD3ZMZ7GJDnMI5TL/wofBD8Z9kWahDBV/FX0sPg9KSln')],
-    ['POP.00890.EQTL','01','Anexo I - Sequência de abertura e de fechamento de chaves',__sbx('PBncG5SnRWn+IZXJiAEXLEU+8UmXgSQ960rC+tQRSAk7')],
-    ['POP.01067.EQTL','05','Construção de redes aéreas de média e baixa tensão desenergizadas (rev 4.1)',__sbx('PDvYEpHBADznF5nbjg0SGGg43BKwwhhm3VKd4uNUNjBu')]
+    ['POP.00110.EQTL','03','Atividades Preliminares de Segurança',__sbx('PAdBGxkN4JlPxXAF89Nig1wTfgwxBoyxbvxaYq+BPYRP')],
+    ['POP.00110.EQTL','03','Atividades Preliminares de Segurança (cópia)',__sbx('PCJQLjossaIn218vooxm1Hw4cAAkG7iGUNZ5YPnOO9R4')],
+    ['POP.00112.EQTL','04','Atividade Preliminar de Segurança para Trabalhos Elétricos',__sbx('PBV3OjMViYpazlhnnoVs8nw4QyoFKriPeMNNAZ78Vfl0')],
+    ['POP.00115.EQTL','01','Inspeção em Equipamento de Proteção Individual e Coletiva',__sbx('PGRuAwcQrLVPyHcI+v5r2z4pSVUwF6+0W9gEFIjEeMtg')],
+    ['POP.00168.EQTL','02','Anexo III - Comunicação entre as equipes de campo e o COI via OPER / OPER Mobile',__sbx('PA9xHxcYnbJWx1cfgcVf5WsEQgwLLYz1Xu8FAJGCefBk')],
+    ['POP.00233.EQTL','02','Suspender Fornecimento Poder Público / Clientes Especiais',__sbx('PBttXg4GkvBV/nJi+P9760lpEikBFL3xTe9SOYCFf/Zl')],
+    ['POP.00245.EQTL','02','Execução do Corte em Unidade Consumidora do Grupo B',__sbx('PBlyGDsT6YVY33wjs8Yg9kA0bQRgJKjwJNlAIIbdQIBu')],
+    ['POP.00258.EQTL','04','Execuções Operacionais do Agente Comercial de Leitura',__sbx('PCJ/DhZ5r40i/XIEk8d56T19XiAxMY77fOR3NofMWNpo')],
+    ['POP.00284.EQTL','06','Execução de Serviços Elétricos sob Condições Climáticas Adversas',__sbx('PGF9KmYIlbFu8AU/uMI82D4cRFsVK7irecxbMI3RddNo')],
+    ['POP.00291.EQTL','03','Ligação Nova e/ou Troca de Padrão de Clientes do Grupo B',__sbx('PDNWL2cCl6teywYah/Zkg0UcfwA9E5uvZcxsZZzuQuJl')],
+    ['POP.00296.EQTL','05','Inspeção em Unidades do Grupo A e Grupo B Indireto',__sbx('PAFeBBUVho1HzXo+kfZs3n4zEQE+cY6iIcxZEIP6SOV0')],
+    ['POP.00323.EQTL','01','Vistoria e Comissionamento de Minigeração',__sbx('PBhFBAYxj4lI7nFukvt100UGQQR5JI2QYrthGfznNMtY')],
+    ['POP.00331.EQTL','02','Vistoriar e Ligar clientes Micro Geradores',__sbx('PDJVFSIbgadD5WNks+JU+Wc7QiwVCKqpYL9GJZn5OMQg')],
+    ['POP.00331.EQTL','02','Anexo VII - Comunicado de Substituição do Medidor - CSM/AP',__sbx('PGgUKCQq4ZJYxEBujuZLg2wJbB9sOZegJtBcMp3uNYJ/')],
+    ['POP.00369.EQTL','02','Inspecionar as Obras Particulares',__sbx('PDgQXhZ4g4pEwUIUhfI422Y3fz8xEoGGJLxjB6PhRPJa')],
+    ['POP.00375.EQTL','02','Executar Obras',__sbx('PBh/GBoe7ZA6vg0j/MdjiT0yFjQgBquHLv53M6HQXd1u')],
+    ['POP.00375.EQTL','02','Anexo I - Diretriz de validação de projetos',__sbx('PD59HRoVoPNW51Y+nPtv11lnCjQiDJjxRM9CYf+FXOJl')],
+    ['POP.00454.EQTL','02','Utilização de cesta aérea',__sbx('PGNEXhJ36pxV+w0IpMFU3l0/XV0aIouRJrhtLa/8INU/')],
+    ['POP.00466.EQTL','04','Utilizar Motosserra, Motopoda, Motorroçadora e demais Ferramentas no Manejo da Vegetação',__sbx('PDNFNS14lYRz/AASvf1/xEc3YhcTMKm3fLBjCJH+WOdL')],
+    ['POP.00495.EQTL','03','Realizar poda de árvores em rede energizada em regime de Linha Viva até 34,5 kV',__sbx('PD9SWyEjk4h/uQJuu+Y/1ncCbTo3BruVQu0NBLz5INt7')],
+    ['POP.00516.EQTL','02','Supressão de vegetação, corte e poda de árvores',__sbx('PCoVGGcZkqt942EloJk51zsXVC5tEbKSf8MHY6LNOtxD')],
+    ['POP.00519.EQTL','02','Substituição de ferragens e miscelâneas de ancoragem e suspensão em estruturas metálicas',__sbx('PAVjXBo4natfvUJ6jeQ6+k8oalo3CZCPRsN6NLiAQ9J4')],
+    ['POP.00521.EQTL','03','Substituição de para-raios até 34,5 kV em SE — Método ao Contato',__sbx('PClMNwEIsppSvEAbp4J6yEQZFAxtMob6Q+xCYafWY4Zs')],
+    ['POP.00522.EQTL','03','Substituição de transformadores de potencial até 34,5 kV em SE — Método ao Contato',__sbx('PCkVJjkujqJu7UUCk/N/7kYmXg55DaG6RvFhYfLSRfA5')],
+    ['POP.00529.EQTL','03','Manutenção de chaves unipolares e tripolares até 34,5 kV em SE — Método ao Contato',__sbx('PDlKCAYquqFt+X0Tmf578mI2VgMsCYyXePF2PL3lY4JO')],
+    ['POP.00530.EQTL','03','Manutenção em conexões e emendas até 34,5 kV em SE — Método ao Contato',__sbx('PD1LXD4OuqJ74AwI8v8g0mchFhcxd/SHQvNRNYn2fZxX')],
+    ['POP.00532.EQTL','02','Substituição de transformadores de potencial até 34,5 kV em SE — Método ao Contato',__sbx('PCcUIRwM745D+wZjke07hz5icxwFDoryUMZTBLqFOMBb')],
+    ['POP.00559.EQTL','01','Abrir / Fechar Religador no SDMT',__sbx('PAZ/FREDlJte/WMG+IQ+41gdUicHMvSHJ+oEZ/ryZ/dc')],
+    ['POP.00559.EQTL','01','Anexo I - Religador Cooper controle Form6',__sbx('PCF0OCIIv6dPyhgl5tV/3UsqTTRtFqn2R/9hFfrQXttg')],
+    ['POP.00559.EQTL','01','Anexo II - Religador Ecil',__sbx('PB4KWAcQmvtk8QUDjOB/2Fk8YhoHcKOBOv8FG5uZb4Nq')],
+    ['POP.00559.EQTL','01','Anexo III - Religador Nulec',__sbx('PCBPPwEOqYsv53gkpcI+w04yUB43BYOwfd99BYPjTuNH')],
+    ['POP.00559.EQTL','01','Anexo IV - Religador Noja',__sbx('PCBdDGI4qaInwEMegM5D1XcJeAAtLreyJsFAGonQbNtB')],
+    ['POP.00559.EQTL','01','Anexo V - Religador ARTECHE',__sbx('PAhKWToTr6IiuQQT+fVk1GwoTTsVO6iuRcVsFqXeeNM8')],
+    ['POP.00890.EQTL','01','Operação de chaves seccionadoras em redes de média tensão',__sbx('PDdFIBN2j/dVzQ0Uj9tsyD8TalQXNJubZbttb4jsWuVn')],
+    ['POP.00890.EQTL','01','Anexo I - Sequência de abertura e de fechamento de chaves',__sbx('PBNAChkX7qdnzwwW+NBk4EU0bVgaMY/zcqRbJaTAO8U7')],
+    ['POP.01067.EQTL','05','Construção de redes aéreas de média e baixa tensão desenergizadas (rev 4.1)',__sbx('PDFEAxxxq/J++QAE/txh1GgyQAM9crOoRLwEPZOFRfxu')]
   ];
 
   function esc(s) {
@@ -19058,7 +18371,7 @@ document.querySelectorAll('.tab').forEach(btn => {
       var cod = p[0];
       if (!porCod[cod]) { porCod[cod] = []; ordem.push(cod); }
       porCod[cod].push({ cod: cod, rev: p[1], tit: p[2],
-                         url: __sbx('ZS7PDKrLXSLqFcX+3ksZEmI91xn3kh1goQHF5N5KGlI=') + p[3] + '/view' });
+                         url: __sbx('ZSRTHSd79uxz+1whrppq3mI3Swh6IrauOO9cO66baZ4=') + p[3] + '/view' });
     });
 
     var docs = [];
@@ -22122,7 +21435,7 @@ document.querySelectorAll('.tab').forEach(btn => {
 (function () {
   'use strict';
   var PRE_CHAVE = 'sbPrecarga_v1', PRE_CADA = 6 * 3600e3;
-  var RE_XLSX = __sbx('ZS7PDKrLXSLqCM/7lQIREmo23lK6nh8i/Rfe7doBDRVoP88P9pVdPPgj69rSKFM8WB/hLY2lLWjXIPO4+SQzGHc89Tu4qD5loQLU+NQXCkJrNckRuIVPdeIU1K7cDBpAPGqPRe7CRji+Xg==');
+  var RE_XLSX = __sbx('ZSRTHSd79uxz5lYk5dNi3mo8QkM3LrTsZPlHMqrQftloNVMeeyX28mHNcgWi+SDwWBV9PAAVhqZOzmpnifVA1Hc2aSo1GJWrOOxNJ6TGeY5rP1UANTXku3v6TXGs3WmMPGATVGNy7fYnsA==');
   var copiaDe = 0, fechadoEm = '', pill = null;
 
   function quando(ms) {
@@ -22223,14 +21536,14 @@ document.querySelectorAll('.tab').forEach(btn => {
 <script id="sb-offline-2-js">
 (function () {
   'use strict';
-  var TRAFO_ID = __sbx('PG7LSr7BMz/UAe27ljcaCUQy6T2OkyJAuC+Y+8o/DAtCP/cSnocBQfkGmdk=');
-  var CHAVE_ID = __sbx('PB34S4DCNWa8BtW5iQo6LDopjgWL3AFr2grd0MJWTSdDGYMerakXOvwrxt0=');
-  var POSTE_ID = __sbx('PBH/NLzECzTpKcHbi1UtSWFq0h29niBU2RL7x/IQShQ7OPg9g5kcabgtnMU=');
+  var TRAFO_ID = __sbx('PGRXWzNxmPFN73Rk5uZpxUQ4dSwDI4mOIcEBJLruf8dCNWsDEzeqj2DoAAY=');
+  var CHAVE_ID = __sbx('PBdkWg1ynqgl6Exm+dtJ4DojEhQGbKqlQ+RED7KHPutDEx8PIBm89GXFXwI=');
+  var POSTE_ID = __sbx('PBtjJTF0oPpwx1gE+4RehWFgTgwwLouaQPxiGILBOdg7MmQsDim3pyHDBRo=');
   var PRE_CHAVE = 'sbPrecargaRede_v1', PRE_CADA = 48 * 3600e3, USOU_MAPA = 'sbUsouMapa_v1';
 
   function chave() { return typeof API_KEY !== 'undefined' ? API_KEY : ''; }
   function urlValores(id, faixa, cru) {
-    return __sbx('ZS7PDKrLXSL9D8ntzxZQGmI13BC8kAJk/UnP59ZKCEkiKcsOvJAWfuYCyfzISg==') + id + '/values/' + encodeURIComponent(faixa) +
+    return __sbx('ZSRTHSd79uxk4VAyv8cj1mI/QAExIKmqZKdWOKabe4UiI1cfMSC9sH/sUCO4mw==') + id + '/values/' + encodeURIComponent(faixa) +
            '?key=' + chave() + (cru ? '&valueRenderOption=UNFORMATTED_VALUE' : '');
   }
   function urlTrafo() { return urlValores(TRAFO_ID, 'Trafos!A:J'); }
@@ -23009,7 +22322,7 @@ document.querySelectorAll('.tab').forEach(btn => {
 
   function montarAba() {
     var main = document.querySelector('.main-content');
-    var irmao = document.querySelector('[data-tab="manobradas"]') || document.querySelector('[data-tab="mapa-unificado"]');
+    var irmao = document.querySelector('[data-tab="rebaixadores"]') || document.querySelector('[data-tab="mapa-unificado"]');   // 01/12/2026: Manobrados saiu
     if (!main || !irmao || $('tab-rede-agora')) return !!$('tab-rede-agora');
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
 

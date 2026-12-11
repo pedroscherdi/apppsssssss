@@ -24,13 +24,14 @@
    Ao publicar uma versão nova do site, MUDE o VERSAO abaixo.
    ════════════════════════════════════════════════════════════════════════ */
 
-const VERSAO = 'setupboom-2026-12-01';
+const VERSAO = 'setupboom-2026-12-11b';
 const SB_LIBS = 'sb-libs-v1';
 const SB_DADOS = 'sb-dados-v1';
 const SB_MAPA = 'sb-mapa-v1';   // pedaços do mapa vetorial (etapa 3, 16/11/2026)
 const SB_R2 = 'sb-r2-v1';       // setas, material dos postes e índices dos pacotes por região (etapa 4/5)
 const R2_MAPAS = 'https://pub-5be5c4c95218461ba8eafdd09a51bfa8.r2.dev/mapas/';
 const R2_DADOS = 'https://pub-5be5c4c95218461ba8eafdd09a51bfa8.r2.dev/dados/';
+const R2_RAMAIS = 'https://pub-5be5c4c95218461ba8eafdd09a51bfa8.r2.dev/ramais/';   // ramais dos postes (11/12/2026)
 const ESPERA = 7000;   // ms esperando a planilha antes de cair na cópia guardada
 const CASCA = ['./', './index.html'];
 
@@ -136,12 +137,12 @@ async function guardar(req, copia, nomeCache) {
 }
 
 /* Arquivos de dados no R2 (dados/<versão>/...): o caminho tem a versão, então
-   não mudam — cópia primeiro. Só o dados/atual.json (que diz qual é a versão
-   nova) vai à rede primeiro, e cai na cópia sem sinal. */
+   não mudam — cópia primeiro. Só o dados/atual.json e o ramais/indice.json (que
+   dizem qual é a versão nova) vão à rede primeiro, e caem na cópia sem sinal. */
 async function r2Dado(e) {
   const req = e.request;
   const c = await caches.open(SB_R2);
-  if (req.url.split('?')[0].endsWith('/dados/atual.json')) {
+  if (/\/(dados\/atual|ramais\/indice)\.json$/.test(req.url.split('?')[0])) {
     try {
       const res = await fetch(req, { cache: 'no-store' });
       if (res.ok) e.waitUntil(guardar(req, res.clone(), SB_R2).catch(() => {}));
@@ -225,7 +226,7 @@ self.addEventListener('fetch', e => {
   const url = e.request.url;
 
   if (url.startsWith(R2_MAPAS)) { e.respondWith(mapaPedaco(e)); return; }
-  if (url.startsWith(R2_DADOS)) { e.respondWith(r2Dado(e)); return; }
+  if (url.startsWith(R2_DADOS) || url.startsWith(R2_RAMAIS)) { e.respondWith(r2Dado(e)); return; }
 
   if (eLib(url)) {
     e.respondWith(
